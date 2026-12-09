@@ -1,0 +1,5 @@
+# Only one library is needed to run the program.
+numpy>=1.24
+
+# Needed only to run the tests (python -m pytest).
+pytest>=7.0
